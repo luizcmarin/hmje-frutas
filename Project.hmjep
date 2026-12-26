@@ -1,5 +1,5 @@
 프로젝트 Frutas의
-    버전은 "0.1.0"이다.
+    버전은 "0.2.0"이다.
 
 모듈 Frutas의
     원본 경로는 "Sources/Frutas"이고,
@@ -7,10 +7,25 @@
     의존 라이브러리는
         HmjeUI와,
         HmjeGraphics와,
+        HmjeFiles와,
         기반이다.
+
+# 규칙을 웹판과 견주는 콘솔 시험 / a conferência das regras / the rules test
+모듈 FrutasTest의
+    원본 경로는 "Sources"이고,
+    원본 파일은
+        "Frutas/regras.hmje"와,
+        "FrutasTest/main.hmje"이고,
+    의존 라이브러리는 기반이다.
 
 앱 Frutas의
     시작 모듈은 Frutas이고,
+    지원 플랫폼은
+        Windows 11 이상과,
+        macOS 14 이상이다.
+
+실행 파일 FrutasTest의
+    시작 모듈은 FrutasTest이고,
     지원 플랫폼은
         Windows 11 이상과,
         macOS 14 이상이다.
